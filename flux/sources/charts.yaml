@@ -35,7 +35,7 @@ spec:
   interval: 10m
   url: https://github.com/WebSpellChecker/admin-panel-helm
   ref:
-    tag: v1.5.0   # chart 1.5.0, Admin-panel 3.5.0
+    tag: v1.6.0   # chart 1.6.0, Admin-panel 3.6.0
   ignore: |
     # put only the chart directory in the artifact
     /*
