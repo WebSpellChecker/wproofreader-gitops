@@ -18,4 +18,4 @@ charts:
     revision: v1.7.0   # chart 1.7.0, WProofreader Server 6.21.0.0
   adminPanel:
     repoURL: https://github.com/WebSpellChecker/admin-panel-helm
-    revision: v1.5.0   # chart 1.5.0, Admin-panel 3.5.0
+    revision: v1.6.0   # chart 1.6.0, Admin-panel 3.6.0
